@@ -29,7 +29,7 @@ A 3D lawn mowing game that runs in the browser, built with Three.js.
 ### Fin & Fury · in development
 A 3D survivor-style action game built in **Unity 6** (C#, URP). You play as a fish fighting waves of sea creatures on a coral reef, with auto-firing elemental abilities, level-up choices, evolving powers and boss fights over a 20-minute run.
 - Full game loop: 4 elements with evolutions, 5 enemy tiers, 4 bosses, and a meta-progression shop that saves between runs
-- Procedurally generated arena, plus sound effects and music synthesized in code
+- Reef arena and creature meshes built from code by editor tools, plus sound effects and music synthesized in code
 - Local co-op with split-screen and drop-in controllers; online co-op for up to 6 players over Steam is next
 
 *Work in progress, so the repo is private for now.*
