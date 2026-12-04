@@ -1,6 +1,6 @@
 # Hi, I'm Jacob Pagnotta 👋
 
-Computer Engineering grad (B.Eng., University of Guelph) based in St. Catharines, Ontario.
+Computer Engineering grad (B.Eng., University of Guelph) based in St. Catharines, Ontario. Portfolio: **[pagnobi.github.io](https://pagnobi.github.io/)**
 
 I spent four years at **iNTERFACEWARE**, a healthcare integration software company, where I went from Technical Support Engineer to Technical Manager. I debugged integration, API and data issues for hospitals and health-IT customers, and I like fixing problems at the source: a self-serve license activation page I built cut those support tickets by about 50%.
 
