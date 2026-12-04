@@ -16,8 +16,6 @@ Lead developer. Syncs real bank accounts and helps people track budgets, spendin
 - **Mobile:** React Native (Expo) app
 - **DevOps:** Docker, Fly.io, GitHub Actions CI running ~25 test files against a real Postgres
 
-*The code is private because it handles real financial data. Happy to walk through it in an interview.*
-
 ### [Arcane Tricks](https://pagnobi.github.io/arcane-tricks/) · [repo](https://github.com/pagnobi/arcane-tricks)
 A trick-taking card game of wizards and jesters you can play in VR or the browser, solo against AI bots or online with friends.
 - JavaScript, Three.js, WebXR, WebRTC for peer-to-peer multiplayer
@@ -31,8 +29,6 @@ A 3D survivor-style action game built in **Unity 6** (C#, URP). You play as a fi
 - Full game loop: 4 elements with evolutions, 5 enemy tiers, 4 bosses, and a meta-progression shop that saves between runs
 - Reef arena and creature meshes built from code by editor tools, plus sound effects and music synthesized in code
 - Local co-op with split-screen and drop-in controllers; online co-op for up to 6 players over Steam is next
-
-*Work in progress, so the repo is private for now.*
 
 ## 🧰 Skills
 
