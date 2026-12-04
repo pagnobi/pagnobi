@@ -28,12 +28,12 @@ A 3D lawn mowing game that runs in the browser, built with Three.js.
 
 ## 🧰 Skills
 
-**Languages:** JavaScript, TypeScript, Python, SQL, PowerShell, C#
-**Web:** Node.js, Express, React, React Native (Expo), REST APIs, WebSockets
-**Data:** PostgreSQL, SQL migrations
-**Cloud and DevOps:** Docker, Fly.io, GitHub Actions, Git
-**Integrations:** Plaid, LLM APIs, HL7 / healthcare interfaces
-**Support:** troubleshooting production systems, root-cause analysis, documentation, Jira, Confluence
+- **Languages:** JavaScript, TypeScript, Python, SQL, PowerShell, C#
+- **Web:** Node.js, Express, React, React Native (Expo), REST APIs, WebSockets
+- **Data:** PostgreSQL, SQL migrations
+- **Cloud and DevOps:** Docker, Fly.io, GitHub Actions, Git
+- **Integrations:** Plaid, LLM APIs, HL7 / healthcare interfaces
+- **Support:** troubleshooting production systems, root-cause analysis, documentation, Jira, Confluence
 
 ## 📫 Get in touch
 
